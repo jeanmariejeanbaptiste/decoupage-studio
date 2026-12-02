@@ -128,8 +128,8 @@ class Numbering(unittest.TestCase):
         self.assertEqual([sh.number for sh in cut.sequences[0].shots], ["1", "2", "2A", "2B", "3"])
 
     def test_sequence_numbers(self):
-        cut = Cut({"sequences": [{"label": "a", "shots": [{}]}, {"label": "b", "number": "4A", "shots": [{}]}, {"label": "c", "number": 8, "shots": [{}]}, {"label": "d", "shots": [{}]}]})
-        self.assertEqual([s.number for s in cut.sequences], [1, "4A", 8, 9])
+        cut = Cut({"sequences": [{"label": "a", "shots": [{}]}, {"label": "b", "number": "4A", "shots": [{}]}, {"label": "c", "number": 8, "shots": [{}]}, {"label": "d", "shots": [{}]}, {"label": "e", "number": "9A", "shots": [{}]}, {"label": "f", "shots": [{}]}]})
+        self.assertEqual([s.number for s in cut.sequences], [1, "4A", 8, 9, "9A", 10])
 
 
 class Timing(unittest.TestCase):

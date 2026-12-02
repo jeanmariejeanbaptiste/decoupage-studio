@@ -15,6 +15,7 @@ from reportlab.pdfgen import canvas as rl_canvas
 
 PT = 25.4 / 72  # 1 pt en mm
 PX = 25.4 / 96  # 1 px CSS en mm
+ARROW, ARROW_EM = "\u2192", 0.9
 
 FONT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fonts")
 # Graisses de l'application (Inter) : 400, 500, 600, 700, 700 italique.
@@ -38,6 +39,8 @@ class Fonts:
             spec = (overrides or {}).get(weight) or (overrides or {}).get("all")
             if spec and not str(spec).lower().endswith((".ttf", ".otf")):
                 self.names[weight] = str(spec)  # police standard PDF (Helvetica, Times-Roman…)
+                # Les images (PNG) ont besoin d'un fichier .ttf : Inter y tient lieu de police standard.
+                self.paths[weight] = os.path.join(FONT_DIR, file)
                 continue
             path = spec if spec else os.path.join(FONT_DIR, file)
             if spec and not os.path.isabs(path):
@@ -56,15 +59,17 @@ class Fonts:
         return self.names[weight]
 
     def width(self, text: str, weight: str, size_pt: float) -> float:
-        """Largeur en mm."""
-        return pdfmetrics.stringWidth(text, self.names[weight], size_pt) * PT
+        """Largeur en mm. La flèche « → », absente d'Inter latin, est tracée (ARROW_EM de large)."""
+        parts = text.split(ARROW)
+        w = sum(pdfmetrics.stringWidth(t, self.names[weight], size_pt) for t in parts) * PT
+        return w + (len(parts) - 1) * ARROW_EM * size_pt * PT
 
     def pil(self, weight: str, size_pt: float, scale: float):
         from PIL import ImageFont
         path = self.paths.get(weight) or self.paths.get("regular")
         if not path:
             return ImageFont.load_default()
-        return ImageFont.truetype(path, max(1, round(size_pt * PT * scale)))
+        return ImageFont.truetype(path, max(1.0, size_pt * PT * scale))
 
 
 def hex_rgb(c: str):
@@ -112,12 +117,13 @@ class PdfSurface:
         c.line(x1 * mm, self._y(y1), x2 * mm, self._y(y2))
 
     def text(self, x, baseline, s, weight, size_pt, color, char_space=0.0):
+        if ARROW in s:
+            return draw_with_arrows(self, x, baseline, s, weight, size_pt, color)
         c = self.c
         c.setFillColorRGB(*[v / 255 for v in hex_rgb(color)])
         t = c.beginText(x * mm, self._y(baseline))
         t.setFont(self.fonts.name(weight), size_pt)
-        if char_space:
-            t.setCharSpace(char_space / PT)
+        t.setCharSpace(char_space / PT)  # toujours réglé : l'espacement persiste sinon d'un texte à l'autre
         t.textOut(s)
         c.drawText(t)
 
@@ -140,7 +146,6 @@ class PdfSurface:
         self.c.restoreState()
 
     def finish(self):
-        self.c.showPage() if not self.started else None
         self.c.save()
 
 
@@ -184,6 +189,8 @@ class PngSurface:
         self.d.line([self._p(x1), self._p(y1), self._p(x2), self._p(y2)], fill=hex_rgb(color), width=max(1, round(width * self.scale)))
 
     def text(self, x, baseline, s, weight, size_pt, color, char_space=0.0):
+        if ARROW in s:
+            return draw_with_arrows(self, x, baseline, s, weight, size_pt, color)
         f = self.fonts.pil(weight, size_pt, self.scale)
         if not char_space:
             self.d.text((self._p(x), self._p(baseline)), s, font=f, fill=hex_rgb(color), anchor="ls")
@@ -207,6 +214,24 @@ class PngSurface:
 
     def finish(self):
         self._flush()
+
+
+def draw_with_arrows(surf, x, baseline, s, weight, size_pt, color):
+    """Texte contenant « → » : la flèche est un trait et une pointe, à mi-hauteur des minuscules."""
+    em = size_pt * PT
+    parts = s.split(ARROW)
+    for i, part in enumerate(parts):
+        if part:
+            surf.text(x, baseline, part, weight, size_pt, color)
+            x += surf.fonts.width(part, weight, size_pt)
+        if i < len(parts) - 1:
+            y = baseline - em * 0.3
+            lw = em * (0.09 if weight in ("bold", "bolditalic") else 0.07)
+            x1, x2 = x + em * 0.12, x + em * (ARROW_EM - 0.12)
+            surf.line(x1, y, x2, y, color, lw)
+            surf.line(x2 - em * 0.22, y - em * 0.2, x2, y, color, lw)
+            surf.line(x2 - em * 0.22, y + em * 0.2, x2, y, color, lw)
+            x += em * ARROW_EM
 
 
 def cover_crop(img, ratio):

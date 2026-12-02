@@ -402,7 +402,8 @@ class Cut:
             if number in (None, ""):
                 # Sans numéro imposé : la position ; après un numéro donné, la suite logique.
                 prev = self.sequences[-1].number if self.sequences else 0
-                number = prev + 1 if isinstance(prev, int) else si + 1
+                m = re.match(r"\d+", str(prev))
+                number = int(m.group(0)) + 1 if m else si + 1
             elif isinstance(number, str) and re.fullmatch(r"\d+", number.strip()):
                 number = int(number)
             shots, blocks, order = [], {}, []

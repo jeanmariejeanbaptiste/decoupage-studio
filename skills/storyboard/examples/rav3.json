@@ -1,0 +1,801 @@
+{
+ "project": {
+  "title": "RAV3",
+  "version": "V3",
+  "date": "2026-12-02",
+  "format": "16:9",
+  "shotCodeFormat": "3.4",
+  "labelStyle": "court",
+  "tcMode": "piste",
+  "tcGranularity": "action",
+  "footer": true,
+  "perSheet": 4
+ },
+ "sequences": [
+  {
+   "label": "CHAMBRE ADMIRATRICE",
+   "shots": [
+    {
+     "subject": "Admiratrice",
+     "value": "Taille",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Tilt haut",
+      "trav avant"
+     ],
+     "focal": 16,
+     "actionId": "b0",
+     "action": "Admiratrice assise sur le lit, pensive",
+     "tc": "0:00 - 0:35",
+     "images": [
+      "images/frame-1.jpg"
+     ]
+    },
+    {
+     "subject": "Admiratrice",
+     "value": "Rapproché",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire"
+     ],
+     "focal": 16,
+     "actionId": "b0",
+     "images": [
+      "images/frame-2.jpg"
+     ]
+    },
+    {
+     "subject": "Admiratrice",
+     "value": "Gros plan",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire"
+     ],
+     "focal": 16,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Admiratrice",
+     "value": "Taille",
+     "angle": [
+      "3/4 Dos"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 16,
+     "actionId": "b1",
+     "action": "Elle prend l'affiche de la vedette",
+     "tc": "0:00 - 0:35"
+    },
+    {
+     "subject": "Affiche",
+     "value": "Insert",
+     "angle": [
+      "Plongé"
+     ],
+     "movement": [
+      "Tilt bas"
+     ],
+     "focal": 16,
+     "actionId": "b2",
+     "action": "Regarde l'affiche de la vedette",
+     "tc": "0:00 - 0:35",
+     "images": [
+      "images/frame-3.jpg",
+      "images/frame-4.jpg"
+     ]
+    },
+    {
+     "subject": "Admiratrice",
+     "value": "Rapproché",
+     "angle": [
+      "Hauteur regard",
+      "Profil"
+     ],
+     "movement": [
+      "Traveling avant"
+     ],
+     "focal": 16,
+     "actionId": "b3",
+     "action": "se rapproche lentement de la fenetre",
+     "tc": "0:00 - 0:35"
+    }
+   ]
+  },
+  {
+   "label": "PARC DES COQUELICOTS",
+   "shots": [
+    {
+     "subject": "Main candice",
+     "value": "Insert",
+     "angle": [
+      "-"
+     ],
+     "movement": [
+      "Traveling avant"
+     ],
+     "focal": 50,
+     "actionId": "b0",
+     "action": "Candice marche sur le pont en laissant glisser sa main sur la rambarde",
+     "tc": "0:00 - 0:51"
+    },
+    {
+     "subject": "Candice",
+     "value": "Taille",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Rapproché",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Taille",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b1",
+     "action": "Marche le long du chemin en chantant",
+     "tc": "TOUT",
+     "mergeBreak": [
+      "angle"
+     ]
+    },
+    {
+     "subject": "Candice",
+     "value": "Rapproché",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b1"
+    },
+    {
+     "subject": "Candice",
+     "value": "Taille",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire"
+     ],
+     "focal": 50,
+     "actionId": "b2",
+     "action": "Chante assise sur un banc",
+     "tc": "TOUT",
+     "mergeBreak": [
+      "angle"
+     ]
+    },
+    {
+     "subject": "Candice",
+     "value": "Rapproché",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire"
+     ],
+     "focal": 50,
+     "actionId": "b2"
+    },
+    {
+     "subject": "Candice",
+     "value": "Taille",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b2"
+    }
+   ]
+  },
+  {
+   "label": "JARDIN SQY",
+   "shots": [
+    {
+     "subject": "Candice",
+     "value": "Moyen",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b0",
+     "action": "Candice marche le chemin en chantant",
+     "tc": "0:51 - 1:16"
+    },
+    {
+     "subject": "Candice",
+     "value": "Taille",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Rapproché",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Gros plan",
+     "angle": [
+      "Face",
+      "Plongée"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    }
+   ]
+  },
+  {
+   "label": "LOGE",
+   "shots": [
+    {
+     "subject": "Vedette",
+     "value": "Insert",
+     "angle": [
+      "Contre plongée"
+     ],
+     "movement": [
+      "Fixe"
+     ],
+     "focal": 70,
+     "actionId": "b0",
+     "action": "La vedette met du rouge à lèvres",
+     "tc": "0:20 - 0:36"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Insert",
+     "angle": [
+      "Contre plongée"
+     ],
+     "movement": [
+      "Fixe"
+     ],
+     "focal": 70,
+     "actionId": "b1",
+     "action": "se maquille la joue",
+     "tc": "0:20 - 0:36"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Insert",
+     "angle": [
+      "Contre plongée"
+     ],
+     "movement": [
+      "Fixe"
+     ],
+     "focal": 70,
+     "actionId": "b2",
+     "action": "se coiffe les cheveux",
+     "tc": "0:20 - 0:36"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Insert",
+     "angle": [
+      "Contre plongée"
+     ],
+     "movement": [
+      "Fixe"
+     ],
+     "focal": 70,
+     "actionId": "b3",
+     "action": "elle met ses bagues",
+     "tc": "0:20 - 0:36"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Insert",
+     "angle": [
+      "Contre plongée"
+     ],
+     "movement": [
+      "Fixe"
+     ],
+     "focal": 70,
+     "actionId": "b4",
+     "action": "maquilleuse lui fais les cils",
+     "tc": "0:20 - 0:36"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Insert",
+     "angle": [
+      "Contre plongée"
+     ],
+     "movement": [
+      "Fixe"
+     ],
+     "focal": 70,
+     "actionId": "b5",
+     "action": "elle enlève ses lunettes",
+     "tc": "0:20 - 0:36"
+    }
+   ]
+  },
+  {
+   "label": "ROND POINT SQY",
+   "shots": [
+    {
+     "subject": "Candice",
+     "value": "Moyen",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire",
+      "suivi"
+     ],
+     "focal": 50,
+     "actionId": "b0",
+     "movementSep": " + ",
+     "action": "Candi marche et chante en déambulant.",
+     "tc": "1:34 - 2:01"
+    },
+    {
+     "subject": "Candice",
+     "value": "Taille",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire",
+      "suivi"
+     ],
+     "focal": 50,
+     "actionId": "b0",
+     "movementSep": " + "
+    },
+    {
+     "subject": "Candice",
+     "value": "Rapproché",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire",
+      "suivi"
+     ],
+     "focal": 50,
+     "actionId": "b0",
+     "movementSep": " + "
+    },
+    {
+     "subject": "Candice",
+     "value": "Gros plan",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire",
+      "suivi"
+     ],
+     "focal": 50,
+     "actionId": "b0",
+     "movementSep": " + "
+    }
+   ]
+  },
+  {
+   "label": "ESCALIERS SQY",
+   "shots": [
+    {
+     "subject": "Candice",
+     "value": "Moyen",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling latéral"
+     ],
+     "focal": 50,
+     "actionId": "b0",
+     "action": "Candice descend marches en chantant",
+     "tc": "2:01 - 2:26"
+    },
+    {
+     "subject": "Candice",
+     "value": "Taille",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling latéral"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Rapproché",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling latéral"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Gros plan",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling latéral"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Moyen",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Taille",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Rapproché",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Gros plan",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 50,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Candice",
+     "value": "Taille",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire"
+     ],
+     "focal": 50,
+     "actionId": "b1",
+     "action": "Elle pose un dernier pas et s'arrête et le soleil se lève derrière son dos",
+     "tc": "2:01 - 2:26"
+    },
+    {
+     "subject": "Candice",
+     "value": "Rapproché",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire"
+     ],
+     "focal": 50,
+     "actionId": "b1"
+    }
+   ]
+  },
+  {
+   "label": "SALLE DE CONCERT",
+   "shots": [
+    {
+     "subject": "Vedette",
+     "value": "Rapproché",
+     "angle": [
+      "Dos",
+      "contre plongée"
+     ],
+     "movement": [
+      "Traveling avant"
+     ],
+     "focal": 16,
+     "actionId": "b0",
+     "action": "La vedette marche en direction du piano",
+     "tc": "2:00 - 3:01"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Taille",
+     "angle": [
+      "Dos",
+      "contre plongée"
+     ],
+     "movement": [
+      "Trav. avant",
+      "Trav. circulaire"
+     ],
+     "focal": 16,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Très GP",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Pano",
+      "Trav. arrière"
+     ],
+     "focal": 100,
+     "actionId": "b0"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Taille",
+     "angle": [
+      "3/4 Dos",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling latéral"
+     ],
+     "focal": 50,
+     "actionId": "b1",
+     "action": "Assise, elle joue au piano",
+     "tc": "2:00 - 3:01"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Rapproché",
+     "angle": [
+      "3/4 Dos",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling latéral"
+     ],
+     "focal": 50,
+     "actionId": "b1"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Gros plan",
+     "angle": [
+      "3/4 Dos",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling latéral"
+     ],
+     "focal": 50,
+     "actionId": "b1"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Ensemble",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling avant"
+     ],
+     "focal": 16,
+     "actionId": "b1"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Insert",
+     "angle": [
+      "Plongé"
+     ],
+     "movement": [
+      "Traveling avant"
+     ],
+     "focal": 50,
+     "actionId": "b2",
+     "action": "Ses mains qui jouent au piano",
+     "tc": "2:00 - 3:01"
+    },
+    {
+     "subject": "Vedette",
+     "value": "Rapproché",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling avant"
+     ],
+     "focal": 50,
+     "actionId": "b3",
+     "action": "Dernière parole \"ma vedette\"",
+     "tc": "2:00 - 3:01"
+    },
+    {
+     "subject": "Admiratrice",
+     "value": "Moyen",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling avant"
+     ],
+     "focal": 16,
+     "actionId": "b4",
+     "action": "L'admiratrice, assise, admire la vedette",
+     "tc": "2:00 - 3:01"
+    },
+    {
+     "subject": "Admiratrice",
+     "value": "Moyen",
+     "angle": [
+      "Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Traveling arrière"
+     ],
+     "focal": 16,
+     "actionId": "b4"
+    },
+    {
+     "subject": "Admiratrice",
+     "value": "Taille",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire"
+     ],
+     "focal": 16,
+     "actionId": "b4"
+    },
+    {
+     "subject": "Admiratrice",
+     "value": "Taille",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire"
+     ],
+     "focal": 16,
+     "actionId": "b4"
+    },
+    {
+     "subject": "Admiratrice",
+     "value": "Rapproché",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire"
+     ],
+     "focal": 16,
+     "actionId": "b4"
+    },
+    {
+     "subject": "Admiratrice",
+     "value": "Gros plan",
+     "angle": [
+      "3/4 Face",
+      "Hauteur regard"
+     ],
+     "movement": [
+      "Trav circulaire"
+     ],
+     "focal": 16,
+     "actionId": "b4"
+    }
+   ]
+  }
+ ]
+}
