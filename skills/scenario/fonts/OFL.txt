@@ -1,0 +1,11 @@
+Courier Prime
+Copyright (c) 2013, Quote-Unquote Apps (http://quoteunquoteapps.com),
+with Reserved Font Name "Courier Prime".
+
+These fonts are licensed under the SIL Open Font License, Version 1.1.
+The full license text is available with a FAQ at: https://openfontlicense.org
+
+In short: the fonts may be used, embedded, redistributed and bundled with
+any software, free of charge. They may not be sold by themselves. Modified
+versions must not use the Reserved Font Name and must remain under the OFL.
+The fonts are provided "as is", without warranty of any kind.
