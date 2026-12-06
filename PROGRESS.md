@@ -336,3 +336,20 @@ Accueil refait, Paramètres en rubriques avec raccourcis modifiables, onglet Exp
 - « Subjectif » retiré des angles.
 - Téléphone : bouton de connexion réduit à l'icône, formulaire sur toute la largeur.
 - Refusés : programme par poste, mot de passe oublié, lien avec Set.a.light.
+
+## Après 2.11.0 — 2026-12-06 (fin de la session longue)
+- `docs/regles-mise-en-page.md` : règles techniques des exports (scénario KIT, découpage, storyboard), [DA] séparée, consigne pour une IA.
+- `docs/reference/lorem/` : fichiers Lorem ipsum originaux de l'utilisateur (PDF, Word, Final Draft, Fountain, par cas).
+- `skills/` : trois skills Claude (`scenario-kit`, `decoupage-technique`, `storyboard`), Python (reportlab, openpyxl, Pillow), notice `skills/README.md`.
+  - Scénario : 9/9 relevés KIT conformes (`skills/scenario/scripts/test_fixtures.py`), identique à l'octet à la sortie de l'application.
+  - Découpage : fusions identiques à l'app sur RAV3 (`skills/decoupage/scripts/test_merges.py`, 15 tests) ; PDF, PNG, XLSX, modèle vierge `--blank`.
+  - Écarts connus : largeurs de colonnes non ajustées au contenu, pas de plan-séquence ni de caméras d'interview, numérotation non déduite du scénario ; .docx jamais ouvert dans Word.
+- Nom réel retiré des tests ; vérification « données personnelles » faite (aucun secret dans le dépôt).
+
+## Reprise (pour un nouveau compte ou une nouvelle session)
+1. Lire `CLAUDE.md` (règles, préférences de l'utilisateur, architecture, chantiers), puis ce fichier.
+2. Cap décidé : la voix et Claude d'abord. Étape suivante = l'outil en artefact piloté par Claude (Chat, Bureau, Code), projets sur l'ordinateur, lien de partage pour l'affichage ; connecteur MCP ensuite.
+3. En attente d'accord explicite de l'utilisateur (« déploie le correctif ») : durcir `server/relay/accounts.js` — 3 inscriptions et 20 connexions par heure et par IP (`cf-connecting-ip` transmis à `Accounts` en `x-ip`), quota 250 Mo par compte, corps de connexion ≤ 1000 octets ; puis `npm run deploy:relay`. Rien n'est appliqué ni déployé.
+4. Déploiement du serveur : `npm run deploy:relay` exige un jeton Cloudflare (`CLOUDFLARE_API_TOKEN`, ou celui ajouté par le réseau de la session d'origine, environnement « decoupage-studio »). Un autre compte devra créer son propre jeton (Workers Scripts : modifier) ; le serveur en ligne : https://share.decoupage-studio.workers.dev.
+5. Accordés, non faits : horaire par plan ; « Même lieu que » dans la page des lieux de tournage. Proposés : préfixer les noms des skills (« decoupage-studio-… »).
+6. Branches `wip-*` déjà fusionnées : à supprimer seulement si l'utilisateur le demande.
